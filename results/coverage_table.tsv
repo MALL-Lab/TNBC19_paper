@@ -1,0 +1,7 @@
+Cohort	Platform	Dataset_version	N_patients	Events	EPV_per_gene	Genes_mappable	Coverage_pct
+SCAN-B train	RNA-seq (StringTie FPKM, adjusted gene matrix)	2022 release (FPKM, 9206 samples, n=874 TNBC post-filter)	572	164	8.63	19	100
+SCAN-B test	RNA-seq (StringTie FPKM, adjusted gene matrix)	2022 release (FPKM, 9206 samples, n=874 TNBC post-filter)	143	32	1.68	19	100
+TCGA TNBC IHC	RNA-seq (fpkm_unstrand, GDC)	GDC Data Release 45.0 (fpkm_unstrand SE) + curated IHC TNBC subset	115	18	0.95	19	100
+METABRIC TNBC IHC	Microarray (Illumina HT-12)	cBioPortal brca_metabric_mrna (Illumina HT-12 v3, full profile, 19,850 genes, portal v7.2.0, study importDate 2026-01-05, retrieved 2026-10-25) + sample IHC clinical (TNBC by ER/PR/HER2 IHC)	276	146	8.11	18	94.7
+FUSCC-TNBC (RFS)	RNA-seq (FPKM, hg38)	figshare 10.6084/m9.figshare.19783498.v5 (FPKM, n=357 TNBC)	357	49	2.58	19	100
+Wang 2024	RNA-seq (Salmon counts, log2 CPM+1)	Zenodo 10.5281/zenodo.14204217 (Salmon counts, n=92 TNBC with OS)	92	21	1.11	19	100

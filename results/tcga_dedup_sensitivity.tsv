@@ -1,0 +1,3 @@
+version	n_patients	n_genes	n	events	C	C_lo	C_hi	HR_per_SD	HR_lo	HR_hi	logHR	se_logHR	p	HR_0_5y	HR_0_5y_lo	HR_0_5y_hi	p_0_5y	events_0_5y	dropped_samples
+115 samples (primary analysis)	114	19	115	18	0.6377	0.4957	0.7797	1.7005	0.9801	2.9505	0.53094	0.28114	0.059	1.5149	0.8496	2.7012	0.159	15	none
+114 patients (01A kept)	114	19	114	18	0.6378	0.4943	0.7813	1.7095	0.9854	2.9655	0.53618	0.28106	0.0564	1.5251	0.8549	2.7208	0.153	15	TCGA-AC-A2QH-01B-04R-A22O-07

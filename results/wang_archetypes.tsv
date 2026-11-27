@@ -1,0 +1,18 @@
+section	cohort	panel	block	analysis	n	events	k_groups	estimate	ci_lo	ci_hi	logHR	se_logHR	df	eta2_H	p	logHR_change_pct	note
+9	SCAN-B test	full19	mapping	full cohort	143	32	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+9	SCAN-B test	full19	mapping	mapped by exact sample ID	125	27	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+9	SCAN-B test	full19	mapping	mapped by Patient	8	3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	SA of another sample of the same patient
+9	SCAN-B test	full19	mapping	mapped, total	133	30	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	Wang SCAN-B IDs mapped to Patient via SCANB.9206, fig8c SCAN-B patients with more than one SA: 0, exact vs Patient SA agree 125/125
+9	SCAN-B test	full19	mapping	unmapped	10	2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+9	SCAN-B test	full19	Kruskal-Wallis	score by SA (mapped)	133	30	9	34.60958	NA	NA	NA	NA	8	0.2146	3.149e-05	NA	estimate = H, eta2_H = (H - k + 1) / (n - k)
+9	SCAN-B test	full19	Cox OS	full cohort (reference)	143	32	NA	1.51554	1.06149	2.16382	0.41577	0.18169	NA	NA	0.02211	NA	HR per 1-SD of the full cohort
+9	SCAN-B test	full19	Cox OS	mapped, unadjusted	133	30	NA	1.56471	1.08986	2.24646	0.4477	0.18452	NA	NA	0.01525	NA	HR per 1-SD of the mapped set
+9	SCAN-B test	full19	Cox OS	mapped, stratified by SA	133	30	NA	1.61056	1.06879	2.42695	0.47658	0.20921	NA	NA	0.02273	6.45	strata(SA), 9 strata, strata without events: 0, logHR_change_pct vs mapped unadjusted
+9	METABRIC	met7	mapping	full cohort	276	146	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+9	METABRIC	met7	mapping	mapped by patientId	258	136	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+9	METABRIC	met7	mapping	mapped, total	258	136	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	fig8c METABRIC IDs outside our TNBC IHC cohort: 77
+9	METABRIC	met7	mapping	unmapped	18	10	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+9	METABRIC	met7	Kruskal-Wallis	score by SA (mapped)	258	136	9	76.06653	NA	NA	NA	NA	8	0.2734	3.016e-13	NA	estimate = H, eta2_H = (H - k + 1) / (n - k)
+9	METABRIC	met7	Cox OS	full cohort (reference)	276	146	NA	1.27682	1.08837	1.4979	0.24437	0.08148	NA	NA	0.002706	NA	HR per 1-SD of the full cohort
+9	METABRIC	met7	Cox OS	mapped, unadjusted	258	136	NA	1.24783	1.05945	1.46971	0.22141	0.0835	NA	NA	0.00801	NA	HR per 1-SD of the mapped set
+9	METABRIC	met7	Cox OS	mapped, stratified by SA	258	136	NA	1.1652	0.95287	1.42485	0.1529	0.10264	NA	NA	0.1363	-30.94	strata(SA), 9 strata, strata without events: 0, logHR_change_pct vs mapped unadjusted

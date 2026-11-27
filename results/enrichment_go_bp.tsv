@@ -1,0 +1,2 @@
+ID	Description	GeneRatio	BgRatio	RichFactor	FoldEnrichment	zScore	pvalue	p.adjust	qvalue	geneID	Count
+GO:0033623	regulation of integrin activation	2/18	17/17158	0.117647058823529	112.143790849673	14.8574099969351	0.000140056000251955	0.040616240073067	0.0327288758483516	FARP2/CDH17	2

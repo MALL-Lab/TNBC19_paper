@@ -1,0 +1,60 @@
+{
+  "title": "TNBC-19: analysis code of a 19-gene transcriptomic signature in triple-negative breast cancer",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "description": "<p>Code, reference outputs and figures of the manuscript <em>A 19-gene transcriptomic signature associated with immune infiltration and overall survival in triple-negative breast cancer</em> (Fernandez-Lozano, Martínez-Rodríguez and V.-del-Río). The pipeline derives the frozen 19-gene signature TNBC-19 on SCAN-B and validates it in TCGA-BRCA, METABRIC, FUSCC-TNBC and the spatial TNBC series of Wang et al. 2024. No input data are included.</p>",
+  "creators": [
+    {
+      "name": "Fernandez-Lozano, Carlos",
+      "orcid": "0000-0003-0413-5677",
+      "affiliation": "Department of Computer Science and Information Technologies, Universidade da Coruña, A Coruña, Spain, and Institute of Biomedical Research of A Coruña (INIBIC), A Coruña University Hospital (CHUAC), A Coruña, Spain"
+    },
+    {
+      "name": "Martínez-Rodríguez, Lucía",
+      "orcid": "0009-0000-0779-223X",
+      "affiliation": "Department of Computer Science and Information Technologies, Universidade da Coruña, A Coruña, Spain"
+    },
+    {
+      "name": "V.-del-Río, Patricia",
+      "orcid": "0009-0005-6917-277X",
+      "affiliation": "Servicio de Ginecología, Hospital Universitario Lucus Augusti (HULA), Servizo Galego de Saúde (SERGAS), Lugo, Spain"
+    }
+  ],
+  "keywords": [
+    "triple-negative breast cancer",
+    "prognostic signature",
+    "survival analysis",
+    "external validation",
+    "transcriptomics",
+    "R"
+  ],
+  "notes": "Licences: code (build_paper.sh, the R scripts in scripts/ and cluster/run_pipeline.sbatch) under MIT. Results, figures, frozen signature files and documentation under CC BY 4.0. The CollecTRI network in prior_knowledge/ is third-party content under the composite licence of its sources (TRRUST CC BY-SA 4.0, HTRIdb LGPL v3, GEREDB AFL 3.0, ExTRI, TFactS, CytReg, SIGNOR, IntAct and GOA CC BY 4.0, other sources as listed by OmniPath), see NOTICE.md in that folder. Funding: project PID2024-162441OA-I00 funded by MICIU/AEI/10.13039/501100011033 and by ERDF, EU, and RePo-SUDOE (S1/1.1/P0033), co-financed by the Interreg Sudoe Programme through the European Regional Development Fund (ERDF). This research project was made possible through the access granted by the Galician Supercomputing Center (CESGA) to its supercomputing infrastructure.",
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/yzxtxn4nmd.3",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.19783498.v5",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.14204217",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1093/nar/gkad841",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ]
+}

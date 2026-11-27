@@ -1,0 +1,17 @@
+section	analysis	endpoint	source	panel	term	n	events	estimate	ci_lo	ci_hi	logHR	se_logHR	p	p_BH	note
+4	primary	OS	bulk	full19	score per SD	92	21	1.432	0.93811	2.1859	0.35907	0.2158	0.09613	NA	strength=MARGINAL (classify_strength of headline_summary.R) interpretation=consistent (reference: pooled full-panel HR 1.41 of SCAN-B test, TCGA and FUSCC)
+4	primary directional C	OS	bulk	full19	Harrell C (reverse=TRUE)	92	21	0.59262	0.46261	0.72263	NA	NA	NA	NA	asymptotic CI
+5	standard Cox, period-split input (OS_days > 0)	OS	bulk	full19	score per SD (scale())	91	21	1.432	0.93811	2.1859	0.35907	NA	0.09613	NA	check row, equals primary (one patient with OS time 0 dropped)
+5	period 0-5y	OS	bulk	full19	score per SD x period 0-5y	91	11	1.26631	0.71553	2.24104	0.23611	NA	0.4176	NA	n = patients contributing time to the period
+5	period 5y+	OS	bulk	full19	score per SD x period 5y+	72	10	1.687	0.87889	3.23814	0.52295	NA	0.116	NA	late events >= 10: TRUE (interpretable)
+5	cox.zph global (transform=km)	OS	bulk	full19	Schoenfeld chi-square	91	21	0.86604	NA	NA	NA	NA	0.3521	NA	df=1
+6	S1 OS censored at 10 years	OS (10y admin censoring)	bulk	full19	score per SD	92	18	1.24484	0.7871	1.96877	0.21901	0.23388	0.3491	0.4887	exploratory, BH over the 7 secondary analyses
+6	S2 iDFS	iDFS	bulk	full19	score per SD	92	34	1.47121	1.06978	2.02327	0.38609	0.16257	0.01755	0.1139	exploratory, BH over the 7 secondary analyses
+6	S3 RFS	RFS	bulk	full19	score per SD	92	27	1.3603	0.94572	1.9566	0.3077	0.18547	0.0971	0.2266	exploratory, BH over the 7 secondary analyses
+6	S4 DRFS	DRFS	bulk	full19	score per SD	92	22	1.32539	0.8782	2.00029	0.28171	0.21	0.1798	0.3146	exploratory, BH over the 7 secondary analyses
+6	S5 METABRIC 7-gene subset	OS	bulk	met7	score per SD	92	21	1.59942	1.03983	2.46017	0.46964	0.21969	0.03254	0.1139	exploratory, BH over the 7 secondary analyses
+6	S6 12-gene complement	OS	bulk	comp12	score per SD	92	21	1.01279	0.64523	1.58973	0.01271	0.23003	0.9559	0.9559	exploratory, BH over the 7 secondary analyses
+6	S7 ST pseudobulk	OS	pseudobulk	full19	score per SD	92	21	1.1668	0.76198	1.78669	0.15426	0.2174	0.478	0.5576	exploratory, BH over the 7 secondary analyses
+7	multivariable Cox	OS	bulk	full19	score per SD (adjusted)	92	21	1.34124	0.91239	1.97166	0.29359	0.19658	0.1353	NA	N+ n=20
+7	multivariable Cox	OS	bulk	full19	age per year	92	21	1.07794	1.0378	1.11963	0.07505	0.01936	0.0001061	NA	N+ n=20
+7	multivariable Cox	OS	bulk	full19	N+ vs N0	92	21	1.33744	0.49135	3.6405	0.29076	0.51091	0.5693	NA	N+ n=20

@@ -1,0 +1,3 @@
+Analysis	K_cohorts	Cohorts	Pooled_HR	Pooled_CI_lo	Pooled_CI_hi	Cochran_Q	df	p_heterogeneity	I2_pct	Pooled_HR_unrounded	Pooled_CI_lo_unrounded	Pooled_CI_hi_unrounded	Pooled_from
+Early-window (0-5y) HR per 1-SD, fixed-effect meta-analysis	5	SCAN-B_test, TCGA, METABRIC, FUSCC, Wang	1.421	1.235	1.636	1.256	4	0.869	0	1.42119023741362	1.23474511466369	1.63578836387615	unrounded logHR, se_logHR
+Late-window (5y+) HR per 1-SD, cohorts with >= 10 late events, difference test	2	METABRIC, Wang	1.038	0.797	1.351	2.551	1	0.11	60.8	1.03766088052739	0.797144577053178	1.35074631876351	unrounded logHR, se_logHR

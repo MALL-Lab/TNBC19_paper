@@ -1,0 +1,9 @@
+set	cohorts	endpoints	k	pooled_HR	pooled_lo	pooled_hi	pooled_p	Q	Q_df	p_Q	I2	weights
+met7, 4 cohorts	SCAN-B test, TCGA, FUSCC, METABRIC	OS, RFS	4	1.2553	1.1083	1.4218	0.000346	0.2513	3	0.969	0	0.1356, 0.0673, 0.1888, 0.6083
+full19, 3 cohorts with all 19 genes	SCAN-B test, TCGA, FUSCC	OS, RFS	3	1.4075	1.1493	1.7238	0.000949	1.0426	2	0.594	0	0.3240, 0.1353, 0.5406
+met7, same 3 cohorts as full19	SCAN-B test, TCGA, FUSCC	OS, RFS	3	1.2225	1.0019	1.4917	0.0478	0.1399	2	0.932	0	0.3463, 0.1717, 0.4820
+full19, 4 cohorts with all 19 genes	SCAN-B test, TCGA, FUSCC, Wang	OS, RFS	4	1.4121	1.1762	1.6953	0.000216	1.0478	3	0.79	0	0.2635, 0.1101, 0.4397, 0.1868
+full19, 3 OS cohorts with all 19 genes	SCAN-B test, TCGA, Wang	OS	3	1.5212	1.1916	1.942	0.00076	0.236	2	0.889	0	0.4703, 0.1964, 0.3333
+met7, 5 cohorts	SCAN-B test, TCGA, FUSCC, METABRIC, Wang	OS, RFS	5	1.279	1.1348	1.4415	5.55e-05	1.3736	4	0.849	0	0.1252, 0.0621, 0.1742, 0.5613, 0.0772
+met7, 4 RNA-seq cohorts	SCAN-B test, TCGA, FUSCC, Wang	OS, RFS	4	1.2818	1.0699	1.5355	0.00707	1.3726	3	0.712	0	0.2853, 0.1415, 0.3972, 0.1760
+full19, 5 cohorts, METABRIC with 18/19 genes	SCAN-B test, TCGA, FUSCC, METABRIC, Wang	OS, RFS	5	1.3281	1.1767	1.4989	4.29e-06	1.817	4	0.769	0	0.1154, 0.0482, 0.1926, 0.5620, 0.0818

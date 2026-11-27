@@ -1,0 +1,13 @@
+section	test	variable	n	k_groups	estimate	ci_lo	ci_hi	df	eta2_H	p	p_BH_informative	note
+8	Spearman	sTILs (%), pathologist	91	NA	-0.43929	-0.59807	-0.24732	NA	NA	1.32e-05	3.53e-05	estimate = rho, Fisher z CI (Bonett-Wright)
+8	Spearman	CD20 (%), pathologist	87	NA	-0.43168	-0.59512	-0.23396	NA	NA	2.98e-05	5.97e-05	estimate = rho, Fisher z CI (Bonett-Wright)
+8	Spearman	CD3 (%), pathologist	87	NA	-0.38119	-0.55317	-0.17805	NA	NA	0.00027	0.000363	estimate = rho, Fisher z CI (Bonett-Wright)
+8	Spearman	TLS score (29 genes, mean z)	92	NA	-0.6733	-0.78059	-0.52749	NA	NA	1.94e-13	1.55e-12	estimate = rho, Fisher z CI (Bonett-Wright)
+8	Spearman	TLS score without CD79A (28 genes, mean z)	92	NA	-0.65886	-0.76987	-0.50916	NA	NA	9.38e-13	3.75e-12	estimate = rho, Fisher z CI (Bonett-Wright)
+8	Kruskal-Wallis	TIME class, pathologist (nd excluded)	91	4	14.40542	NA	NA	3	0.1311	0.0024	0.00275	estimate = H, eta2_H = (H - k + 1) / (n - k)
+8	Kruskal-Wallis	Bareche subtype (global pseudobulk)	92	5	11.83336	NA	NA	4	0.09004	0.0186	0.0186	estimate = H, eta2_H = (H - k + 1) / (n - k)
+8	Kruskal-Wallis	Spatial archetype (Clinical.RDS)	92	9	29.37891	NA	NA	8	0.25758	0.000272	0.000363	estimate = H, eta2_H = (H - k + 1) / (n - k)
+8	Group median	TIME class, pathologist: FI	17	NA	-0.1284	NA	NA	NA	NA	NA	NA	estimate = median score (frozen-beta scale), nd excluded
+8	Group median	TIME class, pathologist: MR	18	NA	0.0014	NA	NA	NA	NA	NA	NA	estimate = median score (frozen-beta scale), nd excluded
+8	Group median	TIME class, pathologist: SR	33	NA	0.01886	NA	NA	NA	NA	NA	NA	estimate = median score (frozen-beta scale), nd excluded
+8	Group median	TIME class, pathologist: ID	23	NA	0.14545	NA	NA	NA	NA	NA	NA	estimate = median score (frozen-beta scale), nd excluded

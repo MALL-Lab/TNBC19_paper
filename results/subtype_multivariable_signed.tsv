@@ -1,0 +1,6 @@
+Model	C	AIC
+risk only	0.709	2334.7
+Lehmann signed only	0.562	2441.6
+Burstein signed only	0.579	2432.6
+risk + Lehmann signed	0.723	2332.8
+risk + Burstein signed	0.714	2327.2

@@ -1,0 +1,7 @@
+test_family	n_tests	n_raw_p05	n_bh_local05	n_bh_global05	n_bh_global10	n_bonf_global05
+gene_uv_scanb	15472	2344	495	488	804	16
+tf_uv_scanb	719	151	56	39	69	0
+tf_uv_tcga	774	46	0	0	0	0
+tf_uv_metabric	771	145	1	8	26	0
+immune_uv_scanb	10	8	8	7	8	1
+TOTAL	17746	2694	NA	542	907	17

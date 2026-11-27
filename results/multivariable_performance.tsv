@@ -1,0 +1,4 @@
+Model	N_covariates	C_index	C_lower	C_upper	AIC	BIC	logLik
+Clinical only	7	0.726	0.685	0.766	1925	1946.9	-955.5
+Signature only	1	0.711	0.671	0.751	1939.3	1942.4	-968.6
+Signature + clinical	8	0.786	0.753	0.819	1847.8	1872.8	-915.9

@@ -1,0 +1,17 @@
+Metric	Value
+Pooled C-index (genes only)	0.588
+Pooled 95% CI lower (genes only)	0.548
+Pooled 95% CI upper (genes only)	0.628
+Per-fold C-index mean (genes only)	0.596
+Per-fold C-index SD (genes only)	0.069
+Per-fold C-index median (genes only)	0.608
+Pooled C-index (genes + Age)	0.662
+Pooled 95% CI lower (genes + Age)	0.619
+Pooled 95% CI upper (genes + Age)	0.705
+Per-fold C-index mean (genes + Age)	0.664
+Per-fold C-index SD (genes + Age)	0.088
+Per-fold C-index median (genes + Age)	0.644
+Mean genes screened (raw p < 0.05)	2598.4
+Mean genes selected	19.3
+Folds with exactly 20 genes	2
+Folds with fewer than 20 genes screened	0

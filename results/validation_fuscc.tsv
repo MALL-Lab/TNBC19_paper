@@ -1,0 +1,2 @@
+Cohort	Endpoint	Platform	N	Events	C_index	CI_lower	CI_upper	LogRank_p	N_available	N_total
+FUSCC-TNBC	RFS (recurrence-free survival)	RNA-seq (Illumina)	357	49	0.573	0.491	0.656	0.142	19	19

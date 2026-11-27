@@ -1,0 +1,40 @@
+quantity	genes_7	genes_18	source
+N	276	276	pipeline.R, validation_summary.tsv
+Deaths	146	146	pipeline.R, validation_summary.tsv
+Signature genes scored	7	18	pipeline.R, validation_summary.tsv
+Harrell C	0.5961	0.5978	pipeline.R, validation_summary.tsv
+Harrell C 95% CI lower	0.5503	0.5515	pipeline.R, validation_summary.tsv
+Harrell C 95% CI upper	0.6419	0.6441	pipeline.R, validation_summary.tsv
+Log-rank p, high vs low at the median	0.000498	0.000155	pipeline.R, validation_summary.tsv
+HR per 1-SD	1.2768	1.2661	survival_metrics.R, hr_per_sd.tsv
+HR per 1-SD 95% CI lower	1.0884	1.0774	survival_metrics.R, hr_per_sd.tsv
+HR per 1-SD 95% CI upper	1.4979	1.4878	survival_metrics.R, hr_per_sd.tsv
+HR per 1-SD p	0.00271	0.00416	survival_metrics.R, hr_per_sd.tsv
+HR per 1-SD 0-5 y	1.5034	1.4673	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+HR per 1-SD 0-5 y 95% CI lower	1.2305	1.2045	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+HR per 1-SD 0-5 y 95% CI upper	1.8368	1.7874	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+HR per 1-SD 0-5 y p	6.63e-05	0.00014	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+N 0-5 y	276	276	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+Deaths 0-5 y	92	92	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+HR per 1-SD >= 5 y	0.947	0.9436	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+HR per 1-SD >= 5 y 95% CI lower	0.717	0.7073	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+HR per 1-SD >= 5 y 95% CI upper	1.251	1.2589	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+HR per 1-SD >= 5 y p	0.702	0.693	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+N >= 5 y	175	175	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+Deaths >= 5 y	54	54	metabric_ph_sensitivity.R, metabric_ph_sensitivity.tsv
+Schoenfeld global chi-square	5.3814	5.6429	survival_metrics.R, ph_schoenfeld.tsv
+Schoenfeld global p	0.0204	0.0175	survival_metrics.R, ph_schoenfeld.tsv
+Four-group log-rank chi-square (quartiles)	15.4914	21.0937	survival_metrics.R, km_logrank.tsv
+Four-group log-rank df	3	3	survival_metrics.R, km_logrank.tsv
+Four-group log-rank p	0.00144	0.000101	survival_metrics.R, km_logrank.tsv
+Clinical model N (complete cases)	262	262	multivariable_clinical.R, multivariable_metabric_sens.tsv
+Clinical model deaths	139	139	multivariable_clinical.R, multivariable_metabric_sens.tsv
+C clinical	0.6255	0.6255	multivariable_clinical.R, multivariable_metabric_sens.tsv
+C clinical + score	0.6492	0.6389	multivariable_clinical.R, multivariable_metabric_sens.tsv
+Adjusted HR per 1-SD	1.2015	1.1877	multivariable_clinical.R, multivariable_metabric_sens.tsv
+Adjusted HR per 1-SD 95% CI lower	1.0116	0.9908	multivariable_clinical.R, multivariable_metabric_sens.tsv
+Adjusted HR per 1-SD 95% CI upper	1.4272	1.4236	multivariable_clinical.R, multivariable_metabric_sens.tsv
+Adjusted HR per 1-SD p	0.0365	0.0628	multivariable_clinical.R, multivariable_metabric_sens.tsv
+LRT chi-square, score added to clinical	4.3967	3.4432	multivariable_clinical.R, multivariable_metabric_sens.tsv
+LRT df	1	1	multivariable_clinical.R, multivariable_metabric_sens.tsv
+LRT p	0.036	0.0635	multivariable_clinical.R, multivariable_metabric_sens.tsv

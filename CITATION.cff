@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this code or its outputs, please cite the manuscript (preferred-citation) and this repository."
+title: "TNBC-19: analysis code of a 19-gene transcriptomic signature in triple-negative breast cancer"
+type: software
+version: "1.0.0"
+# doi: Zenodo DOI of the release, TBD
+# date-released: date of the release, TBD
+authors:
+  - family-names: Fernandez-Lozano
+    given-names: Carlos
+    email: carlos.fernandez@udc.es
+    orcid: "https://orcid.org/0000-0003-0413-5677"
+    affiliation: "Department of Computer Science and Information Technologies, Universidade da Coruña, A Coruña, Spain, and Institute of Biomedical Research of A Coruña (INIBIC), A Coruña University Hospital (CHUAC), A Coruña, Spain"
+  - family-names: Martínez-Rodríguez
+    given-names: Lucía
+    orcid: "https://orcid.org/0009-0000-0779-223X"
+    affiliation: "Department of Computer Science and Information Technologies, Universidade da Coruña, A Coruña, Spain"
+  - family-names: V.-del-Río
+    given-names: Patricia
+    orcid: "https://orcid.org/0009-0005-6917-277X"
+    affiliation: "Servicio de Ginecología, Hospital Universitario Lucus Augusti (HULA), Servizo Galego de Saúde (SERGAS), Lugo, Spain"
+repository-code: "https://github.com/MALL-Lab/TNBC19_paper"
+license: MIT
+abstract: >-
+  Code, reference outputs and figures of the manuscript on TNBC-19, a frozen
+  19-gene transcriptomic signature of overall survival in triple-negative
+  breast cancer derived on SCAN-B and validated in TCGA-BRCA, METABRIC,
+  FUSCC-TNBC and the spatial TNBC series of Wang et al. 2024. The code is
+  under the MIT licence, the results, figures, frozen signature files and
+  documentation under CC BY 4.0, and the bundled CollecTRI network keeps the
+  licences of its sources (see prior_knowledge/NOTICE.md). No input data are
+  included.
+keywords:
+  - triple-negative breast cancer
+  - prognostic signature
+  - survival analysis
+  - external validation
+  - transcriptomics
+  - R
+preferred-citation:
+  type: article
+  status: preprint
+  title: "A 19-gene transcriptomic signature associated with immune infiltration and overall survival in triple-negative breast cancer"
+  journal: "bioRxiv"
+  # doi: bioRxiv DOI of the preprint, TBD
+  authors:
+    - family-names: Fernandez-Lozano
+      given-names: Carlos
+      orcid: "https://orcid.org/0000-0003-0413-5677"
+    - family-names: Martínez-Rodríguez
+      given-names: Lucía
+      orcid: "https://orcid.org/0009-0000-0779-223X"
+    - family-names: V.-del-Río
+      given-names: Patricia
+      orcid: "https://orcid.org/0009-0005-6917-277X"

@@ -1,0 +1,12 @@
+Metric	Value
+N complete	262
+Events	139
+C (clinical only)	0.626
+C (signature + clinical)	0.639
+HR per 1-SD	1.188
+HR 95% CI lower	0.991
+HR 95% CI upper	1.424
+LRT signature-add p	0.0635
+HR per 1-SD p	0.0628
+LRT signature-add chi-square	3.443
+LRT signature-add p unrounded	0.0635133725564353

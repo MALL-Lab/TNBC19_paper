@@ -1,0 +1,5 @@
+cohort	endpoint	scaling	n	events	r_with_without	C_with	C_without	C_diff	HR_with	HR_without	HR_diff
+SCAN-B test	OS	within-cohort z	143	32	0.99962	0.5951	0.5973	0.0022	1.5155	1.5164	9e-04
+TCGA	OS	within-cohort z	115	18	0.99957	0.6377	0.6466	0.0089	1.7005	1.7044	0.0038
+FUSCC	RFS	within-cohort z	357	49	0.99964	0.5734	0.5757	0.0023	1.2843	1.2911	0.0068
+SCAN-B test (QC)	OS	training (lasso_train_scaling.rds)	143	32	0.99952	0.5948	0.5967	0.0019	1.5072	1.5081	9e-04

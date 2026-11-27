@@ -1,0 +1,4 @@
+Strategy	Lambda	N_genes	C_train	C_test
+lambda.min	0.0424750301844162	66	0.806	0.66
+lambda.1se	0.0981228286644323	0	NA	NA
+custom_20	0.0645582691008833	19	0.705	0.613

@@ -1,0 +1,36 @@
+# Input data: never redistributed (see DATA_INPUTS.tsv and README.md).
+# No trailing slash, so that data is ignored also when it is a symbolic link
+/data
+
+# Intermediate caches written by the pipeline: large, some hold per-patient
+# values, among them the Wang 2024 cache results/wang_risk_scores.rds
+results/*.rds
+
+# Per-patient FUSCC-TNBC table with RFS and age copied from Table S1 of
+# Jiang et al. 2019 (Elsevier user licence, no redistribution). Written by
+# fuscc_validation.R and kept local.
+results/fuscc_risk_scores.tsv
+
+# SLURM logs
+cluster/*.out
+cluster/*.err
+
+# Log folder that the OmnipathR package writes in the working directory
+# whenever it is loaded (the logs record local paths)
+omnipathr-log/
+
+# R session files
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+.Renviron
+.Rproj.user/
+.httr-oauth
+Rplots.pdf
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

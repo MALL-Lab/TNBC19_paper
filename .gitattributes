@@ -1,0 +1,13 @@
+# Text files are stored with LF, so a rerun that writes CRLF shows no diff
+* text=auto
+*.png binary
+*.rds binary
+# Shell and SLURM scripts run on Linux: always LF
+*.sh text eol=lf
+*.sbatch text eol=lf
+# Frozen signature TSVs: LF so the file SHA-256 matches FROZEN_SIGNATURE.md
+/frozen_lasso19*.tsv text eol=lf
+# Prior-knowledge snapshot and its notes: byte-exact, SHA-256 in the README
+prior_knowledge/** -text
+# TCGA column order: LF so its SHA-256 matches scripts/data_prep/README.md
+scripts/data_prep/tcga_brca_se_column_order.txt text eol=lf

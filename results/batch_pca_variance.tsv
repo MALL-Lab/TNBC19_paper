@@ -1,0 +1,5 @@
+Condition	PC	var_explained_pct	r2_cohort	r2_event	cohort_dominates
+raw_log2	PC1	91.26	0.9917	0.1164	TRUE
+raw_log2	PC2	2.8	0.0032	0.0079	FALSE
+per_cohort_zscore	PC1	12.19	0	0.0058	FALSE
+per_cohort_zscore	PC2	9.24	0	0	FALSE

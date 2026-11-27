@@ -1,0 +1,14 @@
+Metric	Value
+Delta C-index (full - clinical)	0.0603
+Delta C 95% CI lower	0.0279
+Delta C 95% CI upper	0.0929
+Delta C p (one-sided, H0: deltaC<=0)	0
+IPCW continuous NRI	0.3586
+IPCW continuous NRI CI lower	0.2501
+IPCW continuous NRI CI upper	0.4619
+IPCW median NRI	0.1086
+IPCW median NRI CI lower	0.054
+IPCW median NRI CI upper	0.1621
+IPCW IDI (5y)	0.1092
+IPCW IDI CI lower	0.0653
+IPCW IDI CI upper	0.159

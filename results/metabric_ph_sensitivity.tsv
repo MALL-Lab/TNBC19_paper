@@ -1,0 +1,7 @@
+Model	HR	CI_lo	CI_hi	p	N	Events
+Standard Cox	1.266	1.077	1.488	0.00416	276	146
+Time-varying: risk_std	6.27	1.715	22.929	0.00552	276	146
+Time-varying: risk_std x log(t)	0.799	0.667	0.958	0.0151	276	146
+Period 0-5y	1.467	1.205	1.787	0.00014	276	92
+Period 5y+	0.944	0.707	1.259	0.693	175	54
+Landmark 5y	0.944	0.707	1.259	0.693	175	54

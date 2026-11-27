@@ -1,0 +1,3 @@
+Cohort	Score	N	Events	SD_score	C_ROR	C_ROR_CI_lo	C_ROR_CI_up	HR_per_SD	HR_CI_lo	HR_CI_up	Wald_p	C_TNBC19_same_patients	C_TNBC19_CI_lo	C_TNBC19_CI_up	Delta_C_TNBC19_minus_ROR	Delta_CI_lo	Delta_CI_up	Boot_SE	p_boot	B
+SCAN-B_test	NCN.ROR.asT0	143	32	18.886	0.53	0.437	0.623	1.226	0.838	1.795	0.294	0.595	0.492	0.698	0.065	-0.066	0.193	0.064	0.296	1000
+SCAN-B_test	NCN.ROR size-matched (asT0 if T.size 0, asT1 if T.size 1)	133	32	19.096	0.556	0.46	0.652	1.308	0.885	1.933	0.178	0.605	0.502	0.707	0.049	-0.075	0.173	0.063	0.418	1000

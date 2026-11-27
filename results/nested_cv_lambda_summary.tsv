@@ -1,0 +1,3 @@
+Strategy	C_mean	C_sd	C_median	N_genes_mean	C_pooled	Pooled_CI_lo	Pooled_CI_hi
+custom_20	0.684	0.073	0.683	20.2	0.676	0.63	0.722
+lambda.min	0.656	0.054	0.651	51.7	0.648	0.599	0.697

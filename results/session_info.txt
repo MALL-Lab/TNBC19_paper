@@ -1,0 +1,114 @@
+=== Reproducibility report ===
+Generated: 2026-11-26 22:10:06 CET
+R version: R version 4.5.2 (2025-10-31 ucrt)
+Platform: x86_64-w64-mingw32
+Running under: Windows 11 x64 (build 26300)
+Working dir: <repo>
+Project root: <repo>
+Seed: 55
+
+=== Dataset versions ===
+  SCANB: 2022 release (FPKM, 9206 samples, n=874 TNBC post-filter)
+  TCGA: GDC Data Release 45.0 (fpkm_unstrand SE) + curated IHC TNBC subset
+  METABRIC: cBioPortal brca_metabric_mrna (Illumina HT-12 v3, full profile, 19,850 genes, portal v7.2.0, study importDate 2026-01-05, retrieved 2026-10-25) + sample IHC clinical (TNBC by ER/PR/HER2 IHC)
+  FUSCC: figshare 10.6084/m9.figshare.19783498.v5 (FPKM, n=357 TNBC)
+  Wang2024: Zenodo 10.5281/zenodo.14204217 (Salmon counts, n=92 TNBC with OS)
+
+=== Frozen inputs (SHA-256) ===
+  METABRIC_expression: <data>/METABRIC/metabric_expression_full.rds
+    4acb9a0027af72fb2a85c1cd1e8eee1e2d82f21367f647c6fe4ff8078480ee8c  matches _config.R
+  CollecTRI_snapshot: <repo>/prior_knowledge/collectri_human_2026-08-05.rds
+    5d2946a32e23cf679bd99c886dfbca63e1e369cff4650ae053320487f089fe38  matches _config.R
+  Frozen_signature: <repo>/frozen_lasso19.tsv
+    e50d1fec7648763b942815cc164ea68126409ed2a87ecb6d4cad88e94becad7d  matches _config.R
+  Frozen_age_beta: <repo>/frozen_lasso19_age.tsv
+    9e52fde37a1afd99b3c55492b3f007403e0d7119f59c6b5ca69517763bcb4c40  matches _config.R
+
+=== Linear algebra ===
+  Matrix products: default
+  BLAS:            (empty, not reported by R)
+  LAPACK:          (empty, not reported by R)
+  LAPACK library:  (empty, not reported by R)
+  LAPACK version:  3.12.1
+
+=== Key package versions ===
+  glmnet                    4.1.10
+  survival                  3.8.3
+  survminer                 0.5.2
+  rms                       8.1.1
+  boot                      1.3.32
+  survIDINRI                1.1.2
+  pec                       2025.6.24
+  timeROC                   0.4.1
+  riskRegression            2026.3.11
+  dcurves                   0.5.1
+  SummarizedExperiment      1.40.0
+  clusterProfiler           4.18.4
+  ReactomePA                1.54.0
+  org.Hs.eg.db              3.22.0
+  GO.db                     3.22.0
+  reactome.db               1.95.0
+  AnnotationDbi             1.72.0
+  decoupleR                 2.16.0
+  GSVA                      2.4.9
+  digest                    0.6.39
+  openssl                   2.3.5
+  dplyr                     1.2.0
+  tidyr                     1.3.2
+  tibble                    3.3.1
+  ggplot2                   4.0.2
+  patchwork                 1.3.2
+  ggrepel                   0.9.7
+  cowplot                   1.2.0
+  svglite                   2.2.2
+  rsvg                      2.7.0
+  magick                    2.9.1
+  DiagrammeR                1.0.11
+  DiagrammeRsvg             0.1
+  readxl                    1.4.5
+  here                      1.0.2
+
+=== Annotation database sources ===
+  org.Hs.eg.db   DBSCHEMAVERSION  2.1
+  org.Hs.eg.db   EGSOURCEDATE     2025-Sep24
+  org.Hs.eg.db   GOSOURCEDATE     2025-07-22
+  org.Hs.eg.db   GOEGSOURCEDATE   2025-Sep24
+  org.Hs.eg.db   ENSOURCEDATE     2025-Sep03
+  GO.db          GOSOURCEDATE     2025-07-22
+  GO.db          GOEGSOURCEDATE   2025-Sep24
+  GO.db          DBSCHEMAVERSION  2.1
+  reactome.db    DBSCHEMAVERSION  95
+  reactome.db    SOURCEDATE       20459
+
+=== Full sessionInfo() ===
+R version 4.5.2 (2025-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Spanish_Spain.utf8  LC_CTYPE=Spanish_Spain.utf8   
+[3] LC_MONETARY=Spanish_Spain.utf8 LC_NUMERIC=C                  
+[5] LC_TIME=Spanish_Spain.utf8    
+
+time zone: Europe/Madrid
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] crayon_1.5.3         vctrs_0.7.1          httr_1.4.8          
+ [4] cli_3.6.5            rlang_1.2.0          otel_0.2.0          
+ [7] DBI_1.3.0            png_0.1-8            generics_0.1.4      
+[10] GO.db_3.22.0         bit_4.6.0            S4Vectors_0.48.1    
+[13] Biostrings_2.78.0    rprojroot_2.1.1      org.Hs.eg.db_3.22.0 
+[16] stats4_4.5.2         KEGGREST_1.50.0      Biobase_2.70.0      
+[19] Seqinfo_1.0.0        fastmap_1.2.0        IRanges_2.44.0      
+[22] memoise_2.0.1        compiler_4.5.2       RSQLite_2.4.6       
+[25] blob_1.3.0           pkgconfig_2.0.3      reactome.db_1.95.0  
+[28] XVector_0.50.0       here_1.0.2           digest_0.6.39       
+[31] R6_2.6.1             AnnotationDbi_1.72.0 tools_4.5.2         
+[34] bit64_4.6.0-1        BiocGenerics_0.56.0  cachem_1.1.0        

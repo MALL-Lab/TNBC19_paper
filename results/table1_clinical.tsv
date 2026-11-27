@@ -1,0 +1,4 @@
+Cohort	Platform	Endpoint	N	Events	Event_pct	Median_FU_days	Age_median	Age_IQR	pT1_pct	pT2_pct	pT3plus_pct	NHG_high_pct	LN_positive_pct
+SCAN-B	RNA-seq (Illumina HiSeq 2000/2500)	Overall survival (all-cause)	715	196	27.4	2128	65	[50-75]	58.1	36.2	5.7	82.9	32.6
+TCGA TNBC IHC	RNA-seq (Illumina HiSeq 2000)	Overall survival (all-cause)	115	18	15.7	754	55	[48-62]	21.7	65.1	13.2	NA	34.9
+METABRIC TNBC IHC	Illumina HT-12 v3 microarray (19,850 genes)	Overall survival (all-cause)	276	146	52.9	2969	54	[44-65]	38.8	54.9	6.2	91.6	52.1
