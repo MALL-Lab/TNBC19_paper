@@ -3,8 +3,8 @@ message: "If you use this code or its outputs, please cite the manuscript (prefe
 title: "TNBC-19: analysis code of a 19-gene transcriptomic signature in triple-negative breast cancer"
 type: software
 version: "1.0.0"
-# doi: Zenodo DOI of the release, TBD
-# date-released: date of the release, TBD
+doi: 10.5281/zenodo.24585448
+date-released: "2026-11-27"
 authors:
   - family-names: Fernandez-Lozano
     given-names: Carlos
