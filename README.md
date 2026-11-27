@@ -1,5 +1,11 @@
 # TNBC-19: analysis code
 
+[![Code licence: MIT](https://img.shields.io/badge/Code_licence-MIT-yellow.svg)](LICENSE)
+[![Results licence: CC BY 4.0](https://img.shields.io/badge/Results_licence-CC_BY_4.0-lightgrey.svg)](LICENSES/README.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24585448.svg)](https://doi.org/10.5281/zenodo.24585448)
+![Funding](https://img.shields.io/badge/Funding-PID2024--162441OA--I00-C6007D)
+[![MALL Lab](https://img.shields.io/badge/MALL-Lab-233452)](https://mall-lab.github.io/)
+
 Code, reference outputs and figures of the manuscript
 
 > Fernandez-Lozano C, Martínez-Rodríguez L, V.-del-Río P. A 19-gene
