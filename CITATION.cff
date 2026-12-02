@@ -4,7 +4,7 @@ title: "TNBC-19: analysis code of a 19-gene transcriptomic signature in triple-n
 type: software
 version: "1.0.0"
 doi: 10.5281/zenodo.24585448
-date-released: "2026-11-27"
+date-released: "2026-12-02"
 authors:
   - family-names: Fernandez-Lozano
     given-names: Carlos
@@ -41,8 +41,11 @@ preferred-citation:
   type: article
   status: preprint
   title: "A 19-gene transcriptomic signature associated with immune infiltration and overall survival in triple-negative breast cancer"
-  journal: "bioRxiv"
-  # doi: bioRxiv DOI of the preprint, TBD
+  journal: "medRxiv"
+  doi: "10.64898/2026.11.30.26369311"
+  year: 2026
+  date-published: "2026-12-01"
+  url: "https://doi.org/10.64898/2026.11.30.26369311"
   authors:
     - family-names: Fernandez-Lozano
       given-names: Carlos

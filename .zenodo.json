@@ -33,6 +33,12 @@
   "notes": "Licences: code (build_paper.sh, the R scripts in scripts/ and cluster/run_pipeline.sbatch) under MIT. Results, figures, frozen signature files and documentation under CC BY 4.0. The CollecTRI network in prior_knowledge/ is third-party content under the composite licence of its sources (TRRUST CC BY-SA 4.0, HTRIdb LGPL v3, GEREDB AFL 3.0, ExTRI, TFactS, CytReg, SIGNOR, IntAct and GOA CC BY 4.0, other sources as listed by OmniPath), see NOTICE.md in that folder. Funding: project PID2024-162441OA-I00 funded by MICIU/AEI/10.13039/501100011033 and by ERDF, EU, and RePo-SUDOE (S1/1.1/P0033), co-financed by the Interreg Sudoe Programme through the European Regional Development Fund (ERDF). This research project was made possible through the access granted by the Galician Supercomputing Center (CESGA) to its supercomputing infrastructure.",
   "related_identifiers": [
     {
+      "identifier": "10.64898/2026.11.30.26369311",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
       "identifier": "10.17632/yzxtxn4nmd.3",
       "relation": "references",
       "resource_type": "dataset",
